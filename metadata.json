@@ -1,0 +1,6 @@
+{
+  "name": "JobPulse",
+  "description": "AI-Powered Job Market Intelligence Platform providing real-time salary insights, skill demand analytics, regional hiring trends, and personalized career roadmaps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
