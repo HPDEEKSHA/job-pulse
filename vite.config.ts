@@ -6,6 +6,7 @@ import { handleGeminiRequest } from './src/server/geminiApi';
 
 export default defineConfig(() => {
   return {
+    base: '/job-pulse/',
     plugins: [
       react(), 
       tailwindcss(),
